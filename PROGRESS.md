@@ -52,11 +52,11 @@ Use the columns P = prepared, G = GitHub published, T = personally tested, U = u
 
 | ID | Project | P | G | T | U | R | I |
 |---|---|---|---|---|---|---|---|
-| 001 | Smart Calculator | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 002 | Student Grade Calculator | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 003 | Electricity Bill Generator | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 004 | ATM Simulator | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 005 | Expense Tracker CLI | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 001 | Smart Calculator | ☑ | ☑ | ☑ | ☐ | ☐ | ☐ |
+| 002 | Student Grade Calculator | ☑ | ☑ | ☑ | ☐ | ☐ | ☐ |
+| 003 | Electricity Bill Generator | ☑ | ☑ | ☑ | ☐ | ☐ | ☐ |
+| 004 | ATM Simulator | ☑ | ☑ | ☑ | ☐ | ☑ | ☐ |
+| 005 | Expense Tracker CLI | ☑ | ☑ | ☑ | ☐ | ☐ | ☐ |
 
 ### Day 02 — Intermediate Python
 
