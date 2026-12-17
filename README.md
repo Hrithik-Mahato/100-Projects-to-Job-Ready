@@ -22,7 +22,7 @@ The initial examples are AI-assisted learning materials prepared while I focus o
 
 - [ROADMAP.md](ROADMAP.md) — complete 20-day curriculum and 100 planned projects.
 - [PROGRESS.md](PROGRESS.md) — preparation, publication and independent learning tracker.
-- [Day 01 — Python Fundamentals](Day-01-Python-Fundamentals/README.md) — first five projects (extract and rename the supplied Day 01 folder first).
+- [Day 01 — Python Fundamentals](Mission100-Day01/README.md) — first five projects (extract and rename the supplied Day 01 folder first).
 
 ## Repository structure
 
