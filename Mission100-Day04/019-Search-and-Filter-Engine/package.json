@@ -1,0 +1,12 @@
+{
+  "name": "search-and-filter-engine",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node main.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

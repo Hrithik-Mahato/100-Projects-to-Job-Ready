@@ -1,0 +1,5 @@
+{
+  "average": 80,
+  "passed": true,
+  "grade": "A"
+}
