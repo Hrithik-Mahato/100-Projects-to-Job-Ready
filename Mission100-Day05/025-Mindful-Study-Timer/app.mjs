@@ -1,0 +1,5 @@
+import { remaining, duration, format } from './logic.mjs';
+const form=document.querySelector('form'),field=document.querySelector('#field'),list=document.querySelector('#list'),status=document.querySelector('#status');
+function button(text,action){const b=document.createElement('button');b.type='button';b.textContent=text;b.onclick=action;return b;}
+const response=await fetch('./sample.json');if(!response.ok)throw Error('Sample unavailable');const sample=await response.json();
+let handle=null,deadline=0;const stop=()=>{clearInterval(handle);handle=null};const tick=()=>{const n=remaining(deadline,Date.now());list.textContent=format(n);if(!n){stop();status.textContent='Session complete!'}};field.value=sample.seconds;list.textContent=format(sample.seconds);form.onsubmit=e=>{e.preventDefault();try{const n=duration(field.value);stop();deadline=Date.now()+n*1000;status.textContent='Focus time';tick();handle=setInterval(tick,200)}catch(e){status.textContent=e.message}};document.querySelector('#extra').append(button('Reset',()=>{stop();list.textContent='00:00';status.textContent='Reset'}));

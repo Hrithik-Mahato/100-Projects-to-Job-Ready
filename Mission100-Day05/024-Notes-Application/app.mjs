@@ -1,0 +1,5 @@
+import { add, remove, decode } from './logic.mjs';
+const form=document.querySelector('form'),field=document.querySelector('#field'),list=document.querySelector('#list'),status=document.querySelector('#status');
+function button(text,action){const b=document.createElement('button');b.type='button';b.textContent=text;b.onclick=action;return b;}
+const response=await fetch('./sample.json');if(!response.ok)throw Error('Sample unavailable');const sample=await response.json();
+const key='mission100-notes';let notes=decode(localStorage.getItem(key),sample);const render=()=>{list.replaceChildren();notes.forEach((x,i)=>{const li=document.createElement('li');li.textContent=x+' ';li.append(button('Delete',()=>{notes=remove(notes,i);save()}));list.append(li)})};const save=()=>{try{localStorage.setItem(key,JSON.stringify(notes));status.textContent='Saved'}catch{status.textContent='Storage unavailable'}render()};form.onsubmit=e=>{e.preventDefault();try{notes=add(notes,field.value);form.reset();save()}catch(e){status.textContent=e.message}};render();

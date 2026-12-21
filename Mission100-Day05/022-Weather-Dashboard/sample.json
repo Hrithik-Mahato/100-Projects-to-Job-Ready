@@ -1,0 +1,12 @@
+[
+  {
+    "city": "Chennai",
+    "temperature": 29,
+    "condition": "Cloudy"
+  },
+  {
+    "city": "Delhi",
+    "temperature": 18,
+    "condition": "Clear"
+  }
+]
