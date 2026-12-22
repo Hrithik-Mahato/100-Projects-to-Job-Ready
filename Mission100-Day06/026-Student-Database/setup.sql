@@ -1,0 +1,2 @@
+CREATE TABLE students(id INTEGER PRIMARY KEY, name TEXT NOT NULL, marks INTEGER CHECK(marks BETWEEN 0 AND 100));
+INSERT INTO students VALUES (1,'Asha',85),(2,'Ravi',45),(3,'Neha',70);
