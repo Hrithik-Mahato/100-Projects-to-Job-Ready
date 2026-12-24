@@ -1,0 +1,8 @@
+{
+  "chennai": {
+    "temperature_c": 30
+  },
+  "delhi": {
+    "temperature_c": 20
+  }
+}
