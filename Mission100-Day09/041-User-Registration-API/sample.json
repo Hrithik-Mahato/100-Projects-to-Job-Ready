@@ -1,0 +1,4 @@
+{
+  "demo_expression": "Registry().register(\"a@example.org\")",
+  "expected": 201
+}

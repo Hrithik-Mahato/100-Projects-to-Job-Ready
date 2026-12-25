@@ -1,0 +1,4 @@
+{
+  "demo_expression": "(lambda t: t.authenticate(t.issue(\"learner\")))(Tokens())",
+  "expected": "learner"
+}

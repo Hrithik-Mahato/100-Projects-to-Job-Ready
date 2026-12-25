@@ -1,0 +1,4 @@
+{
+  "demo_expression": "verify(\"demo-password\", hash_password(\"demo-password\"))",
+  "expected": true
+}

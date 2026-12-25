@@ -1,0 +1,4 @@
+{
+  "demo_expression": "authorize(\"viewer\",\"delete\")",
+  "expected": 403
+}
