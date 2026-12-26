@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Read notes",
+    "done": false
+  },
+  {
+    "id": 2,
+    "title": "Practice code",
+    "done": false
+  }
+]
