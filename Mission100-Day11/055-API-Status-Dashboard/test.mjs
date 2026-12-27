@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {count} from './logic.mjs';import {server} from './server.mjs';import {request} from './api.mjs';const data=JSON.parse(readFileSync(new URL('./sample.json',import.meta.url)));
+test('sample logic',()=>assert.equal(count(data),1));
+test('edge logic',()=>assert.equal(count([]),0));
+test('HTTP integration',async()=>{const s=server();await new Promise(r=>s.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+s.address().port+'/api/services';try{assert.deepEqual(await request(url),data);await assert.rejects(request(url+'?fail=1'),/503/);}finally{await new Promise(r=>s.close(r))}});
