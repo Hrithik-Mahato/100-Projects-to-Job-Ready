@@ -1,0 +1,14 @@
+{
+  "name": "062-notes-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test.mjs",
+    "test:http": "node --test http-test.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.0.0"
+  }
+}
