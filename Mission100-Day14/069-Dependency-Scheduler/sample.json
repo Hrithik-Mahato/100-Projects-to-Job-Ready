@@ -1,0 +1,12 @@
+{
+  "design": [],
+  "code": [
+    "design"
+  ],
+  "test": [
+    "code"
+  ],
+  "deploy": [
+    "test"
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "op": "write",
+    "text": "A"
+  },
+  {
+    "op": "write",
+    "text": "AB"
+  },
+  {
+    "op": "undo"
+  },
+  {
+    "op": "redo"
+  }
+]
