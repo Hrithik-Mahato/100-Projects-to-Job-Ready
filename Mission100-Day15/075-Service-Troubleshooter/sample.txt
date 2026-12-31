@@ -1,0 +1,2 @@
+python3 -m http.server 8000 --bind 127.0.0.1  # terminal 1; terminal 2: bash main.sh http://127.0.0.1:8000
+Expected: HTTP=200; missing path HTTP=404 with exit 1

@@ -1,0 +1,4 @@
+GET / 200
+GET /missing 404
+POST /api 500
+GET / 200

@@ -1,0 +1,1 @@
+# No pip packages. Ubuntu: bash, coreutils, findutils, awk, tar, curl, python3.

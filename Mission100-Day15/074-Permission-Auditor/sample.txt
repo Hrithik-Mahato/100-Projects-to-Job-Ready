@@ -1,0 +1,2 @@
+mkdir -p demo; touch demo/open; chmod 666 demo/open; bash main.sh demo
+Expected: 666 demo/open

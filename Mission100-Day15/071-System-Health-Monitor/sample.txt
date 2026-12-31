@@ -1,0 +1,2 @@
+bash main.sh /proc .
+Expected: RAM_USED=60% aur LOAD_1M=0.25 fixture mein; disk value machine par depend karti hai.

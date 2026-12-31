@@ -1,0 +1,2 @@
+mkdir -p demo; echo hello > demo/note.txt; bash main.sh demo backups
+Expected: backups/backup-XXXXXXXX.tar.gz (absolute path, random name)
