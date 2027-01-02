@@ -1,0 +1,12 @@
+[
+  {
+    "order_id": 1,
+    "product": "Pen",
+    "quantity": 2
+  },
+  {
+    "order_id": 1,
+    "product": "Book",
+    "quantity": 1
+  }
+]
