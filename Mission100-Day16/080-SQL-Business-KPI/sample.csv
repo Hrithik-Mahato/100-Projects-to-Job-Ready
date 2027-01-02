@@ -1,0 +1,5 @@
+day,amount,status
+2027-01-01,100,paid
+2027-01-01,50,cancelled
+2027-01-02,200,paid
+2027-01-02,50,paid
